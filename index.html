@@ -1,1 +1,186 @@
 
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME SPACE — Нерухомість</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            color: #222;
+        }
+
+        header {
+            background: #142b4a;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        nav {
+            background: #203f66;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: linear-gradient(
+                rgba(0,0,0,0.5),
+                rgba(0,0,0,0.5)
+            ), url("https://images.unsplash.com/photo-1600596542815-ffad4c1539a9");
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-top: 15px;
+        }
+
+        .container {
+            padding: 40px 10%;
+            text-align: center;
+        }
+
+        .houses {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px #ccc;
+        }
+
+        .card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            padding: 15px;
+        }
+
+        .card p {
+            padding: 0 15px 20px;
+        }
+
+        .contact {
+            background: #142b4a;
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        footer {
+            background: #0b1c30;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>HOME SPACE</h1>
+    <p>Агентство нерухомості</p>
+</header>
+
+<nav>
+    <a href="#home">Головна</a>
+    <a href="#about">Про нас</a>
+    <a href="#houses">Нерухомість</a>
+    <a href="#contact">Контакти</a>
+</nav>
+
+<section class="hero" id="home">
+    <div>
+        <h1>Знайди дім своєї мрії!</h1>
+        <p>Ми допоможемо знайти ідеальне житло для тебе.</p>
+    </div>
+</section>
+
+<section class="container" id="about">
+    <h2>Про наше агентство</h2>
+    <p>
+        HOME SPACE — агентство нерухомості,
+        яке допомагає купувати, продавати
+        та орендувати нерухомість.
+    </p>
+</section>
+
+<section class="container" id="houses">
+    <h2>Наша нерухомість</h2>
+
+    <div class="houses">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+            <h3>Сучасний будинок</h3>
+            <p>Просторий будинок для сім'ї.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c">
+            <h3>Комфортна квартира</h3>
+            <p>Затишна квартира в сучасному стилі.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea">
+            <h3>Елітна нерухомість</h3>
+            <p>Комфорт та якість у кожній деталі.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Наші контакти</h2>
+    <p>Телефон: +380 00 000 00 00</p>
+    <p>Email: homespace@gmail.com</p>
+    <p>Україна</p>
+</section>
+
+<footer>
+    <p>© 2026 HOME SPACE. Усі права захищені.</p>
+</footer>
+
+</body>
+</html>
+
